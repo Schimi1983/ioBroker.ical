@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "ical",
-    "version": "1.24.1",
+    "version": "1.24.2",
     "news": {
+      "1.24.2": {
+        "en": "A single date of a series is also shown if it was moved from a day outside of the displayed period\nRewrote the documentation",
+        "de": "Ein einzelner Termin einer Serie wird auch dann angezeigt, wenn er von einem Tag außerhalb des angezeigten Zeitraums verschoben wurde\nDokumentation neu geschrieben",
+        "ru": "Отдельная дата серии показывается и тогда, когда она была перенесена со дня вне отображаемого периода\nДокументация написана заново",
+        "pt": "Uma data individual de uma série também é mostrada se tiver sido movida de um dia fora do período apresentado\nDocumentação reescrita",
+        "nl": "Een afzonderlijke datum van een reeks wordt ook getoond als deze is verplaatst vanaf een dag buiten de weergegeven periode\nDocumentatie herschreven",
+        "fr": "Une date isolée d'une série est également affichée si elle a été déplacée depuis un jour situé hors de la période affichée\nDocumentation réécrite",
+        "it": "Una singola data di una serie viene mostrata anche se è stata spostata da un giorno al di fuori del periodo visualizzato\nDocumentazione riscritta",
+        "es": "Una fecha individual de una serie también se muestra si se movió desde un día fuera del período mostrado\nDocumentación reescrita",
+        "pl": "Pojedynczy termin serii jest wyświetlany także wtedy, gdy został przeniesiony z dnia spoza wyświetlanego okresu\nDokumentacja napisana od nowa",
+        "uk": "Окрема дата серії показується й тоді, коли її перенесено з дня поза відображуваним періодом\nДокументацію написано заново",
+        "zh-cn": "系列中的单个日期如果是从显示时间段之外的日期移动过来的，现在也会显示\n重写了文档"
+      },
       "1.24.1": {
         "en": "`control.refresh` is no longer ignored if the calendars are being read at this moment",
         "de": "`control.refresh` wird nicht mehr ignoriert, wenn die Kalender gerade eingelesen werden",
@@ -80,19 +93,6 @@
         "pl": "Zmień wartość common.role dla liczby punktów danych\nUsuń przestarzałą zależność schematu json-\nKonwertuj tłumaczenia na krótki format i18n\nBump Iobroker/test do 6.3.0\nZaktualizuj node-ical z 0.27.2 do 0.27.3",
         "uk": "Змініть common.role на значення для точок даних підрахунку\nВидаліть застарілу залежність json-схеми\nПеретворення перекладів у короткий формат i18n\nБамп-іоброкер/тестування до 6.3.0\nОновлення нод-ical з 0.27.2 до 0.27.3",
         "zh-cn": "将 common.role 更改为计数数据点的值\n移除过时的 json 架构依赖关系\n将翻译转换为简短的 i18n 格式\n将 iobroker/testing 升级到 6.3.0\n将 node-ical 从 0.27.2 更新到 0.27.3"
-      },
-      "1.21.1": {
-        "en": "Update node-ical from 0.27.1 to 0.27.2\nEvents with a time are kept for the configured past days as well (daysPast)",
-        "de": "Update Node-Ical von 0.27.1 auf 0.27.2\nTermine mit Uhrzeit gelten auch für die letzten Tage (DaysPast)",
-        "ru": "Обновите node-ical с 0.27.1 до 0.27.2\nСобытия со временем также сохраняются за настроенные последние дни (DaysPast)",
-        "pt": "Atualize node-ical de 0.27.1 a 0.27.2\nEventos com hora também são mantidos nos últimos dias (daysPast)",
-        "nl": "Node-ical updaten van 0.27.1 naar 0.27.2\nGebeurtenissen met een tijdstip worden ook bewaard voor de geconfigureerde dagen in het verleden (DaysPast)",
-        "fr": "Mise à jour de node-ical de 0.27.1 à 0.27.2\nLes événements chronométrés sont également conservés (DaysPast)",
-        "it": "Aggiorna node-ical da 0.27.1 a 0.27.2\nGli eventi con orario si conservano anche per i giorni passati (DaysPast)",
-        "es": "Actualice node-ical de 0.27.1 a 0.27.2\nLos eventos con hora también guardan los últimos días configurados (DaysPast)",
-        "pl": "Zaktualizuj node-ical z 0.27.1 do 0.27.2\nZdarzenia z czasem są przechowywane również dla skonfigurowanych minionych dni (DaysPast)",
-        "uk": "Оновлення нод-ical з 0.27.1 до 0.27.2\nПодії з часом зберігаються і протягом налаштованих минулих днів (DaysLast)",
-        "zh-cn": "将 node-ical 从 0.27.1 更新到 0.27.2\n带有时间的事件也会保留过去几天的配置 (DaysPast)"
       }
     },
     "titleLang": {
